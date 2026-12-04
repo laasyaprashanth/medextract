@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: medextract
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: LIVE_TERMINOLOGY
+        value: "1"
